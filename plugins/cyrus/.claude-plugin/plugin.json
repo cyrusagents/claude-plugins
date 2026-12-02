@@ -1,0 +1,13 @@
+{
+  "name": "cyrus",
+  "version": "1.0.0",
+  "description": "Set up and operate Cyrus, the background coding agent for Linear, GitHub and Slack. Includes the Cyrus connector and an onboarding skill that walks you through workspace setup.",
+  "author": {
+    "name": "Cyrus",
+    "url": "https://www.atcyrus.com"
+  },
+  "homepage": "https://www.atcyrus.com",
+  "repository": "https://github.com/cyrusagents/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["cyrus", "onboarding", "linear", "github", "slack", "security patching", "pull requests"]
+}

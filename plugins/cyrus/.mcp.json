@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cyrus": {
+      "type": "http",
+      "url": "https://app.atcyrus.com/mcp"
+    }
+  }
+}

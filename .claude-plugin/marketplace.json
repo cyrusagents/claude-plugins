@@ -1,0 +1,19 @@
+{
+  "name": "cyrus",
+  "owner": {
+    "name": "Cyrus",
+    "url": "https://www.atcyrus.com"
+  },
+  "metadata": {
+    "description": "Official Cyrus plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "cyrus",
+      "source": "./plugins/cyrus",
+      "description": "Set up and operate Cyrus, the background coding agent for Linear, GitHub and Slack, from Claude.",
+      "category": "development",
+      "homepage": "https://www.atcyrus.com"
+    }
+  ]
+}
