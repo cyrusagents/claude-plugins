@@ -1,6 +1,6 @@
 {
   "name": "cyrus",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Set up and operate Cyrus, the background coding agent for Linear, GitHub and Slack. Includes the Cyrus connector and an onboarding skill that walks you through workspace setup.",
   "author": {
     "name": "Cyrus",
