@@ -11,7 +11,7 @@
     {
       "name": "cyrus",
       "source": "./plugins/cyrus",
-      "description": "Set up and operate Cyrus, the background coding agent for Linear, GitHub and Slack, from Claude.",
+      "description": "Set up Cyrus, connect GitHub, Linear, and Slack, and check your setup progress from Claude.",
       "category": "development",
       "homepage": "https://www.atcyrus.com"
     }
