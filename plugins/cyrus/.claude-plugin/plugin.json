@@ -18,7 +18,7 @@
     "security patching",
     "pull requests"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://www.atcyrus.com/support",
   "privacyPolicyUrl": "https://www.atcyrus.com/legal/privacy",
   "termsOfServiceUrl": "https://www.atcyrus.com/legal/terms"
