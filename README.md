@@ -35,3 +35,5 @@ The onboarding skill is also served over MCP (the skills extension, at `skill://
 ## Support
 
 [atcyrus.com/support](https://www.atcyrus.com/support)
+
+On supported Claude Code sessions, the `cyrus-events` skill helps you follow updates through the native [MCP Events interface](https://code.claude.com/docs/en/mcp#mcp-events).
